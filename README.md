@@ -20,7 +20,7 @@ My focus is on building dashboards that get used, automating repetitive tasks to
 
 When I'm not working with data, I enjoy going out, photography, cooking, or going to the gym. I love the "aha!" moment when data reveals something new and useful.
 
-🏆 Check Out My Full Portfolio Website: [Your Website Link Here]
+🏆 Check Out My Full Portfolio Website: https://narimanemam.github.io/
 
 ---
 
