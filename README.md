@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi there, I'm Nariman Emam 👋
 
-<!--
-**NarimanEmam/NarimanEmam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Data+Analyst+%7C+Business+Intelligence;Turning+Data+into+Actionable+Insights;Business+Intelligence+Enthusiast;Passionate+About+Learning+and+Growth" alt="Typing SVG" />
+</div>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://linkedin.com/in/nariman-emam-8058a5222">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="mailto:naremanemam4@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail">
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+
+My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
+
+When I'm not working with data, I enjoy going out, photography, cooking, or going to the gym. I love the "aha!" moment when data reveals something new and useful.
+
+🏆 Check Out My Full Portfolio Website: [Your Website Link Here]
+
+---
+
+## 🔭 What I'm Currently Working On
+- 📊 Building end-to-end data analysis projects
+- 🗄️ Cleaning and preparing messy datasets
+- 📈 Designing business dashboards in Power BI
+- 📊 Exploring data visualization techniques in Tableau
+- 🤖 Learning basic Python data analysis & automation
+
+## 🌱 Currently Learning
+- Advanced Excel techniques & formulas
+- Data storytelling & KPI design
+- Python for data analysis (Pandas, NumPy)
+- Business problem-solving using data
+- Introduction to predictive modeling
+
+---
+
+#### Data Analysis & Visualization
+<p>
+  <img src="https://img.shields.io/badge/SQL-Advanced-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL Skill Badge">
+  <img src="https://img.shields.io/badge/Power%20BI-Expert-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge">
+  <img src="https://img.shields.io/badge/Excel-Expert-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
+  <img src="https://img.shields.io/badge/Tableau-Beginner-E97627?style=flat&logo=tableau&logoColor=white" alt="Tableau Skill Badge">
+</p>
+
+#### Programming & Automation
+<p>
+  <img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
+</p>
+
+#### Business Intelligence & Analytics
+<p>
+  <img src="https://img.shields.io/badge/A%2FB%20Testing-Beginner-FF6B6B?style=flat" alt="A/B Testing Skill Badge">
+  <img src="https://img.shields.io/badge/Statistical%20Analysis-Beginner-4ECDC4?style=flat" alt="Statistical Analysis Skill Badge">
+  <img src="https://img.shields.io/badge/Predictive%20Modeling-Beginner-45B7D1?style=flat" alt="Predictive Modeling Skill Badge">
+  <img src="https://img.shields.io/badge/KPI%20Development-Beginner-96CEB4?style=flat" alt="KPI Development Skill Badge">
+</p>
